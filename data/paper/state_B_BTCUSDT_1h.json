@@ -12,7 +12,7 @@
   "haltReason": null,
   "haltedAt": null,
   "forwardStartTimestamp": 1792238400000,
-  "lastProcessedTimestamp": 1795906800000,
+  "lastProcessedTimestamp": 1795935600000,
   "openPositions": [],
   "closedTrades": [
     {
@@ -152,8 +152,8 @@
     "totalPnlPercent": -0.21,
     "maxDrawdown": 0.0023,
     "maxDrawdownPercent": 0.23,
-    "sharpeRatio": -3.69,
-    "sortinoRatio": -3.62,
+    "sharpeRatio": -3.66,
+    "sortinoRatio": -3.59,
     "calmarRatio": -5.07,
     "cagr": -1.19,
     "tradeReturnRatio": 0,
@@ -165,11 +165,11 @@
     "maxConsecutiveWins": 0,
     "maxConsecutiveLosses": 2,
     "maxConsecutiveLossesDollars": 20.76,
-    "maxDrawdownDurationCandles": 914,
-    "maxDrawdownDurationDays": 38.08,
-    "maxDrawdownRecoveryCandles": 848,
-    "maxDrawdownRecoveryDays": 35.33,
-    "percentTimeInMarket": 4.94,
+    "maxDrawdownDurationCandles": 922,
+    "maxDrawdownDurationDays": 38.42,
+    "maxDrawdownRecoveryCandles": 856,
+    "maxDrawdownRecoveryDays": 35.67,
+    "percentTimeInMarket": 4.91,
     "avgExposurePercent": 0.16,
     "averageTradeReturn": -5.19,
     "bestTrade": -5.19,
@@ -241,24 +241,24 @@
         "stoch": 0,
         "fisher": 0
       },
-      "candidate": 24,
-      "passHtf": 24,
-      "passKijunSlope": 24,
-      "passStructure": 24,
-      "passOppositeBlock": 24,
-      "passFisherConfirm": 24,
-      "signalEmitted": 24,
-      "entryAttempted": 24,
+      "candidate": 25,
+      "passHtf": 25,
+      "passKijunSlope": 25,
+      "passStructure": 25,
+      "passOppositeBlock": 25,
+      "passFisherConfirm": 25,
+      "signalEmitted": 25,
+      "entryAttempted": 25,
       "rejected": {
         "max_positions": 0,
         "max_exposure": 0,
         "min_bars": 0,
-        "opposite_not_allowed": 24,
+        "opposite_not_allowed": 25,
         "other": 0
       },
-      "rejectedTotal": 24,
+      "rejectedTotal": 25,
       "executed": 0
     }
   },
-  "updatedAt": 1795906800000
+  "updatedAt": 1795935600000
 }
