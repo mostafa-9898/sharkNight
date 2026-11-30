@@ -12,7 +12,7 @@
   "haltReason": null,
   "haltedAt": null,
   "forwardStartTimestamp": 1792238400000,
-  "lastProcessedTimestamp": 1795989600000,
+  "lastProcessedTimestamp": 1796018400000,
   "openPositions": [],
   "closedTrades": [
     {
@@ -152,10 +152,10 @@
     "totalPnlPercent": -0.21,
     "maxDrawdown": 0.0023,
     "maxDrawdownPercent": 0.23,
-    "sharpeRatio": -3.66,
-    "sortinoRatio": -3.59,
-    "calmarRatio": -5.03,
-    "cagr": -1.18,
+    "sharpeRatio": -3.63,
+    "sortinoRatio": -3.57,
+    "calmarRatio": -4.99,
+    "cagr": -1.17,
     "tradeReturnRatio": 0,
     "tradeSqnLike": 0,
     "profitFactor": 0,
@@ -165,12 +165,12 @@
     "maxConsecutiveWins": 0,
     "maxConsecutiveLosses": 2,
     "maxConsecutiveLossesDollars": 20.76,
-    "maxDrawdownDurationCandles": 937,
-    "maxDrawdownDurationDays": 39.04,
-    "maxDrawdownRecoveryCandles": 871,
-    "maxDrawdownRecoveryDays": 36.29,
-    "percentTimeInMarket": 4.86,
-    "avgExposurePercent": 0.16,
+    "maxDrawdownDurationCandles": 945,
+    "maxDrawdownDurationDays": 39.38,
+    "maxDrawdownRecoveryCandles": 879,
+    "maxDrawdownRecoveryDays": 36.63,
+    "percentTimeInMarket": 4.84,
+    "avgExposurePercent": 0.15,
     "averageTradeReturn": -5.19,
     "bestTrade": -5.19,
     "worstTrade": -5.19,
@@ -260,5 +260,5 @@
       "executed": 0
     }
   },
-  "updatedAt": 1795989600000
+  "updatedAt": 1796018400000
 }
