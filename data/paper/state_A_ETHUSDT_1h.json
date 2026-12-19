@@ -3,16 +3,16 @@
   "symbol": "ETHUSDT",
   "interval": "1h",
   "initialBalance": 10000,
-  "cash": 9409.29,
-  "equity": 10009.65,
-  "peakEquity": 10011.82,
-  "currentDrawdownPercent": 0.02,
-  "maxDrawdownPercent": 0.03,
+  "cash": 9110.39,
+  "equity": 10011.24,
+  "peakEquity": 10016.5,
+  "currentDrawdownPercent": 0.05,
+  "maxDrawdownPercent": 0.05,
   "isHalted": false,
   "haltReason": null,
   "haltedAt": null,
   "forwardStartTimestamp": 1792238400000,
-  "lastProcessedTimestamp": 1797649200000,
+  "lastProcessedTimestamp": 1797670800000,
   "openPositions": [
     {
       "side": "long",
@@ -38,14 +38,14 @@
         }
       },
       "entryPrice": 1499.80953,
-      "currentPrice": 1558.38,
+      "currentPrice": 1568.14,
       "quantity": 0.1998253738259684,
       "investedCost": 300,
       "entryFee": 0.3,
-      "unrealizedPnl": 11.0924622,
-      "unrealizedPnlPercent": 3.6975,
+      "unrealizedPnl": 13.04080755,
+      "unrealizedPnlPercent": 4.3469,
       "entryTime": 1797627600000,
-      "duration": 21600000,
+      "duration": 43200000,
       "symbol": "ETHUSDT"
     },
     {
@@ -72,13 +72,47 @@
         }
       },
       "entryPrice": 1562.791005,
-      "currentPrice": 1558.38,
+      "currentPrice": 1568.14,
       "quantity": 0.19199890299793723,
       "investedCost": 300.35451308813197,
       "entryFee": 0.300354513088132,
-      "unrealizedPnl": -1.44646988,
-      "unrealizedPnlPercent": -0.4816,
+      "unrealizedPnl": 0.4255655,
+      "unrealizedPnlPercent": 0.1417,
       "entryTime": 1797645600000,
+      "duration": 25200000,
+      "symbol": "ETHUSDT"
+    },
+    {
+      "side": "long",
+      "entrySignal": {
+        "action": "BUY",
+        "timestamp": 1797663600000,
+        "price": 1575.89,
+        "reason": "MTF Bullish (strict): 4h/1h aligned + LTF Cross (tk=false, stoch=true, fisher=true)",
+        "metadata": {
+          "stochK": 89.16248471380051,
+          "stochD": 87.68919169369745,
+          "tenkan": 1547.8400000000001,
+          "kijun": 1500.78,
+          "atr": 20.80860452741764,
+          "confirmations": 2,
+          "ichiCross": false,
+          "stochCross": true,
+          "fisherCross": true,
+          "fisherMode": "confirm",
+          "fisherKind": "fisher",
+          "fisherGate": "none",
+          "atrStopEstimatePercent": 1.98
+        }
+      },
+      "entryPrice": 1576.68795,
+      "currentPrice": 1568.14,
+      "quantity": 0.1903957099118808,
+      "investedCost": 300.4951166664244,
+      "entryFee": 0.3004951166664244,
+      "unrealizedPnl": -2.22655525,
+      "unrealizedPnlPercent": -0.741,
+      "entryTime": 1797667200000,
       "duration": 3600000,
       "symbol": "ETHUSDT"
     }
@@ -90,14 +124,14 @@
     "losingTrades": 0,
     "breakEvenTrades": 0,
     "winRate": 0,
-    "totalPnl": 9.65,
-    "totalPnlPercent": 0.1,
-    "maxDrawdown": 0.0003,
-    "maxDrawdownPercent": 0.03,
-    "sharpeRatio": 2.69,
+    "totalPnl": 11.24,
+    "totalPnlPercent": 0.11,
+    "maxDrawdown": 0.0005,
+    "maxDrawdownPercent": 0.05,
+    "sharpeRatio": 2.6,
     "sortinoRatio": 0,
-    "calmarRatio": 12.79,
-    "cagr": 0.42,
+    "calmarRatio": 9.33,
+    "cagr": 0.49,
     "tradeReturnRatio": 0,
     "tradeSqnLike": 0,
     "profitFactor": 0,
@@ -109,14 +143,14 @@
     "maxConsecutiveLossesDollars": 0,
     "maxDrawdownDurationCandles": 2,
     "maxDrawdownDurationDays": 0.08,
-    "maxDrawdownRecoveryCandles": 1,
-    "maxDrawdownRecoveryDays": 0.04,
-    "percentTimeInMarket": 0.35,
-    "avgExposurePercent": 0.01,
+    "maxDrawdownRecoveryCandles": 0,
+    "maxDrawdownRecoveryDays": 0,
+    "percentTimeInMarket": 0.65,
+    "avgExposurePercent": 0.04,
     "averageTradeReturn": 0,
     "bestTrade": 0,
     "worstTrade": 0,
-    "finalBalance": 10009.65,
+    "finalBalance": 10011.24,
     "totalFees": 0,
     "totalFeesPercent": 0,
     "feeDragPercent": 0,
@@ -159,14 +193,14 @@
         "stoch": 0,
         "fisher": 0
       },
-      "candidate": 2,
-      "passHtf": 2,
-      "passKijunSlope": 2,
-      "passStructure": 2,
-      "passOppositeBlock": 2,
-      "passFisherConfirm": 2,
-      "signalEmitted": 2,
-      "entryAttempted": 2,
+      "candidate": 3,
+      "passHtf": 3,
+      "passKijunSlope": 3,
+      "passStructure": 3,
+      "passOppositeBlock": 3,
+      "passFisherConfirm": 3,
+      "signalEmitted": 3,
+      "entryAttempted": 3,
       "rejected": {
         "max_positions": 0,
         "max_exposure": 0,
@@ -175,7 +209,7 @@
         "other": 0
       },
       "rejectedTotal": 0,
-      "executed": 2
+      "executed": 3
     },
     "short": {
       "raw": {
@@ -202,5 +236,5 @@
       "executed": 0
     }
   },
-  "updatedAt": 1797649200000
+  "updatedAt": 1797670800000
 }
