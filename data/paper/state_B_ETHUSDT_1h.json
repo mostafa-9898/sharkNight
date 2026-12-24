@@ -12,7 +12,7 @@
   "haltReason": null,
   "haltedAt": null,
   "forwardStartTimestamp": 1792238400000,
-  "lastProcessedTimestamp": 1798102800000,
+  "lastProcessedTimestamp": 1798128000000,
   "openPositions": [],
   "closedTrades": [
     {
@@ -839,11 +839,11 @@
     "maxConsecutiveWins": 0,
     "maxConsecutiveLosses": 3,
     "maxConsecutiveLossesDollars": 21.18,
-    "maxDrawdownDurationCandles": 122,
-    "maxDrawdownDurationDays": 5.08,
-    "maxDrawdownRecoveryCandles": 70,
-    "maxDrawdownRecoveryDays": 2.92,
-    "percentTimeInMarket": 2.91,
+    "maxDrawdownDurationCandles": 129,
+    "maxDrawdownDurationDays": 5.38,
+    "maxDrawdownRecoveryCandles": 77,
+    "maxDrawdownRecoveryDays": 3.21,
+    "percentTimeInMarket": 2.9,
     "avgExposurePercent": 0.14,
     "averageTradeReturn": -3.53,
     "bestTrade": -0.2,
@@ -934,5 +934,5 @@
       "executed": 0
     }
   },
-  "updatedAt": 1798102800000
+  "updatedAt": 1798128000000
 }
