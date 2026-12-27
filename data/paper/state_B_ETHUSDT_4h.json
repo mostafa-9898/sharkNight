@@ -3,16 +3,16 @@
   "symbol": "ETHUSDT",
   "interval": "4h",
   "initialBalance": 10000,
-  "cash": 9394.85,
-  "equity": 9994.84,
-  "peakEquity": 10003.62,
-  "currentDrawdownPercent": 0.09,
+  "cash": 9203.86,
+  "equity": 10003.74,
+  "peakEquity": 10003.74,
+  "currentDrawdownPercent": 0,
   "maxDrawdownPercent": 0.12,
   "isHalted": false,
   "haltReason": null,
   "haltedAt": null,
   "forwardStartTimestamp": 1792238400000,
-  "lastProcessedTimestamp": 1798329600000,
+  "lastProcessedTimestamp": 1798358400000,
   "openPositions": [
     {
       "side": "long",
@@ -38,14 +38,14 @@
         }
       },
       "entryPrice": 1578.40881,
-      "currentPrice": 1579.78,
+      "currentPrice": 1598.48,
       "quantity": 0.12658317587570994,
       "investedCost": 200,
       "entryFee": 0.2,
-      "unrealizedPnl": -0.22640398,
-      "unrealizedPnlPercent": -0.1132,
+      "unrealizedPnl": 2.1383343,
+      "unrealizedPnlPercent": 1.0692,
       "entryTime": 1798185600000,
-      "duration": 144000000,
+      "duration": 172800000,
       "symbol": "ETHUSDT"
     },
     {
@@ -72,14 +72,14 @@
         }
       },
       "entryPrice": 1610.98509,
-      "currentPrice": 1579.78,
+      "currentPrice": 1598.48,
       "quantity": 0.12406836438885958,
       "investedCost": 200.0723575286684,
       "entryFee": 0.2000723575286684,
-      "unrealizedPnl": -4.26763756,
-      "unrealizedPnlPercent": -2.133,
+      "unrealizedPnl": -1.94987922,
+      "unrealizedPnlPercent": -0.9746,
       "entryTime": 1798200000000,
-      "duration": 129600000,
+      "duration": 158400000,
       "symbol": "ETHUSDT"
     },
     {
@@ -106,13 +106,47 @@
         }
       },
       "entryPrice": 1581.900555,
-      "currentPrice": 1579.78,
+      "currentPrice": 1598.48,
       "quantity": 0.1262512124556474,
       "investedCost": 199.91677983284438,
       "entryFee": 0.1999167798328444,
-      "unrealizedPnl": -0.66708856,
-      "unrealizedPnlPercent": -0.3337,
+      "unrealizedPnl": 1.69144822,
+      "unrealizedPnlPercent": 0.8461,
       "entryTime": 1798315200000,
+      "duration": 43200000,
+      "symbol": "ETHUSDT"
+    },
+    {
+      "side": "long",
+      "entrySignal": {
+        "action": "BUY",
+        "timestamp": 1798329600000,
+        "price": 1579.78,
+        "reason": "MTF Bullish (strict): 4h/1h aligned + LTF Cross (tk=false, stoch=false, fisher=true)",
+        "metadata": {
+          "stochK": 54.08235175677027,
+          "stochD": 52.50511762139661,
+          "tenkan": 1578.4850000000001,
+          "kijun": 1552.335,
+          "atr": 28.07065323581071,
+          "confirmations": 1,
+          "ichiCross": false,
+          "stochCross": false,
+          "fisherCross": true,
+          "fisherMode": "extra-trigger",
+          "fisherKind": "fisher",
+          "fisherGate": "none",
+          "atrStopEstimatePercent": 2.67
+        }
+      },
+      "entryPrice": 1580.559885,
+      "currentPrice": 1598.48,
+      "quantity": 0.1263456116316276,
+      "investedCost": 199.8967020928328,
+      "entryFee": 0.1998967020928328,
+      "unrealizedPnl": 1.86227025,
+      "unrealizedPnlPercent": 0.9316,
+      "entryTime": 1798344000000,
       "duration": 14400000,
       "symbol": "ETHUSDT"
     }
@@ -124,14 +158,14 @@
     "losingTrades": 0,
     "breakEvenTrades": 0,
     "winRate": 0,
-    "totalPnl": -5.16,
-    "totalPnlPercent": -0.05,
+    "totalPnl": 3.74,
+    "totalPnlPercent": 0.04,
     "maxDrawdown": 0.0012,
     "maxDrawdownPercent": 0.12,
-    "sharpeRatio": -2.1,
-    "sortinoRatio": -2.09,
-    "calmarRatio": -0.97,
-    "cagr": -0.12,
+    "sharpeRatio": 0.59,
+    "sortinoRatio": 1.52,
+    "calmarRatio": 0.73,
+    "cagr": 0.09,
     "tradeReturnRatio": 0,
     "tradeSqnLike": 0,
     "profitFactor": 0,
@@ -141,16 +175,16 @@
     "maxConsecutiveWins": 0,
     "maxConsecutiveLosses": 0,
     "maxConsecutiveLossesDollars": 0,
-    "maxDrawdownDurationCandles": 10,
-    "maxDrawdownDurationDays": 1.67,
-    "maxDrawdownRecoveryCandles": 6,
-    "maxDrawdownRecoveryDays": 1,
-    "percentTimeInMarket": 1.19,
-    "avgExposurePercent": 0.05,
+    "maxDrawdownDurationCandles": 12,
+    "maxDrawdownDurationDays": 2,
+    "maxDrawdownRecoveryCandles": 8,
+    "maxDrawdownRecoveryDays": 1.33,
+    "percentTimeInMarket": 1.41,
+    "avgExposurePercent": 0.07,
     "averageTradeReturn": 0,
     "bestTrade": 0,
     "worstTrade": 0,
-    "finalBalance": 9994.84,
+    "finalBalance": 10003.74,
     "totalFees": 0,
     "totalFeesPercent": 0,
     "feeDragPercent": 0,
@@ -206,10 +240,10 @@
         "max_exposure": 0,
         "min_bars": 0,
         "opposite_not_allowed": 0,
-        "other": 1
+        "other": 0
       },
-      "rejectedTotal": 1,
-      "executed": 3
+      "rejectedTotal": 0,
+      "executed": 4
     },
     "short": {
       "raw": {
@@ -236,5 +270,5 @@
       "executed": 0
     }
   },
-  "updatedAt": 1798329600000
+  "updatedAt": 1798358400000
 }
