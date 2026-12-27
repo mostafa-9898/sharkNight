@@ -3,16 +3,16 @@
   "symbol": "ETHUSDT",
   "interval": "4h",
   "initialBalance": 10000,
-  "cash": 9595.75,
-  "equity": 9995.83,
+  "cash": 9394.75,
+  "equity": 9994.74,
   "peakEquity": 10003.62,
-  "currentDrawdownPercent": 0.08,
+  "currentDrawdownPercent": 0.09,
   "maxDrawdownPercent": 0.12,
   "isHalted": false,
   "haltReason": null,
   "haltedAt": null,
   "forwardStartTimestamp": 1792238400000,
-  "lastProcessedTimestamp": 1798300800000,
+  "lastProcessedTimestamp": 1798315200000,
   "openPositions": [
     {
       "side": "long",
@@ -38,14 +38,14 @@
         }
       },
       "entryPrice": 1578.40881,
-      "currentPrice": 1581.06,
+      "currentPrice": 1579.52,
       "quantity": 0.12658317587570994,
       "investedCost": 200,
       "entryFee": 0.2,
-      "unrealizedPnl": -0.06453955,
-      "unrealizedPnlPercent": -0.0323,
+      "unrealizedPnl": -0.2592827,
+      "unrealizedPnlPercent": -0.1296,
       "entryTime": 1798185600000,
-      "duration": 115200000,
+      "duration": 129600000,
       "symbol": "ETHUSDT"
     },
     {
@@ -72,14 +72,48 @@
         }
       },
       "entryPrice": 1610.98509,
-      "currentPrice": 1581.06,
+      "currentPrice": 1579.52,
       "quantity": 0.12406836438885958,
       "investedCost": 200.0723575286684,
       "entryFee": 0.2000723575286684,
-      "unrealizedPnl": -4.10898886,
-      "unrealizedPnlPercent": -2.0538,
+      "unrealizedPnl": -4.29986307,
+      "unrealizedPnlPercent": -2.1492,
       "entryTime": 1798200000000,
-      "duration": 100800000,
+      "duration": 115200000,
+      "symbol": "ETHUSDT"
+    },
+    {
+      "side": "long",
+      "entrySignal": {
+        "action": "BUY",
+        "timestamp": 1798300800000,
+        "price": 1581.06,
+        "reason": "MTF Bullish (strict): 4h/1h aligned + LTF Cross (tk=false, stoch=true, fisher=false)",
+        "metadata": {
+          "stochK": 50.800362428269324,
+          "stochD": 47.949017813928116,
+          "tenkan": 1588.9,
+          "kijun": 1541.4,
+          "atr": 30.596556415496458,
+          "confirmations": 1,
+          "ichiCross": false,
+          "stochCross": true,
+          "fisherCross": false,
+          "fisherMode": "extra-trigger",
+          "fisherKind": "fisher",
+          "fisherGate": "none",
+          "atrStopEstimatePercent": 2.9
+        }
+      },
+      "entryPrice": 1581.900555,
+      "currentPrice": 1579.52,
+      "quantity": 0.1262512124556474,
+      "investedCost": 199.91677983284438,
+      "entryFee": 0.1999167798328444,
+      "unrealizedPnl": -0.69988105,
+      "unrealizedPnlPercent": -0.3501,
+      "entryTime": 1798315200000,
+      "duration": 0,
       "symbol": "ETHUSDT"
     }
   ],
@@ -90,14 +124,14 @@
     "losingTrades": 0,
     "breakEvenTrades": 0,
     "winRate": 0,
-    "totalPnl": -4.17,
-    "totalPnlPercent": -0.04,
+    "totalPnl": -5.26,
+    "totalPnlPercent": -0.05,
     "maxDrawdown": 0.0012,
     "maxDrawdownPercent": 0.12,
-    "sharpeRatio": -2.19,
-    "sortinoRatio": -2.18,
-    "calmarRatio": -0.81,
-    "cagr": -0.1,
+    "sharpeRatio": -2.15,
+    "sortinoRatio": -2.14,
+    "calmarRatio": -1.06,
+    "cagr": -0.13,
     "tradeReturnRatio": 0,
     "tradeSqnLike": 0,
     "profitFactor": 0,
@@ -107,16 +141,16 @@
     "maxConsecutiveWins": 0,
     "maxConsecutiveLosses": 0,
     "maxConsecutiveLossesDollars": 0,
-    "maxDrawdownDurationCandles": 8,
-    "maxDrawdownDurationDays": 1.33,
-    "maxDrawdownRecoveryCandles": 4,
-    "maxDrawdownRecoveryDays": 0.67,
-    "percentTimeInMarket": 0.98,
+    "maxDrawdownDurationCandles": 9,
+    "maxDrawdownDurationDays": 1.5,
+    "maxDrawdownRecoveryCandles": 5,
+    "maxDrawdownRecoveryDays": 0.83,
+    "percentTimeInMarket": 1.08,
     "avgExposurePercent": 0.04,
     "averageTradeReturn": 0,
     "bestTrade": 0,
     "worstTrade": 0,
-    "finalBalance": 9995.83,
+    "finalBalance": 9994.74,
     "totalFees": 0,
     "totalFeesPercent": 0,
     "feeDragPercent": 0,
@@ -172,10 +206,10 @@
         "max_exposure": 0,
         "min_bars": 0,
         "opposite_not_allowed": 0,
-        "other": 1
+        "other": 0
       },
-      "rejectedTotal": 1,
-      "executed": 2
+      "rejectedTotal": 0,
+      "executed": 3
     },
     "short": {
       "raw": {
@@ -202,5 +236,5 @@
       "executed": 0
     }
   },
-  "updatedAt": 1798300800000
+  "updatedAt": 1798315200000
 }
